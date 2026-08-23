@@ -447,7 +447,11 @@ Project: ScamCheck – Opportunity Verification
 Hackathon: Hackspora 2.0
 
 Team Members:
-Add your team member names here.
+keerthiga I
+Madhumitha S
+Naveen S
+Manisha S
+Kesika S
 
 ---
 
